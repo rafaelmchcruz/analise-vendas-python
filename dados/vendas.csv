@@ -1,0 +1,9 @@
+id_venda, data, cliente, produto, categoria, quantidade, preco_unitario
+1,2025-01-10, Ana, Teclado, Eletronicos, 2, 150
+2,2025-01-11, Carlos, Mouse, Eletronicos, 1, 80
+3,2025-02-05, Ana, Monitor, Eletronicos, 1, 900
+4,2025-02-10, Joao, Cadeira, Moveis, 1, 600
+5,2025-03-01, Pedro, Mouse, Eletronicos, 3, 80
+6,2025-03-05, Ana, Teclado, Eletronicos, 1, 150
+7,2025-03-07, Carlos, Monitor, Eletronicos, 1, 900
+8,2025-03-10, Joao, Cadeira, Moveis, 2, 600
